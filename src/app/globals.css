@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-ink: #0c1219;
+  --color-steel: #16202c;
+  --color-plate: #1e2b3a;
+  --color-line: #8b97a6;
+  --color-paper: #f3efe6;
+  --color-paper-2: #e7e1d4;
+  --color-amber: #e3a008;
+  --font-display: var(--font-barlow);
+  --font-sans: var(--font-source);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-ink);
+  color: var(--color-ink);
+  font-family: var(--font-source), "Source Sans 3", sans-serif;
+}
+
+.font-display {
+  font-family: var(--font-barlow), "Barlow Condensed", sans-serif;
+}
+
+summary::-webkit-details-marker {
+  display: none;
+}
