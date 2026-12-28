@@ -1,0 +1,134 @@
+/**
+ * Central site configuration.
+ * Lead notifications default to leadNotifyEmail. Override with LEAD_NOTIFY_EMAIL.
+ */
+export const site = {
+  name: "Abilene Rigging",
+  legalName: "Abilene Rigging",
+  domain: "https://abilenerigging.com",
+  phoneDisplay: "(551) 206-7835",
+  phoneTel: "tel:+15512067835",
+  phoneE164: "+15512067835",
+  leadNotifyEmail: "chris@strtupboost.com",
+  city: "Abilene",
+  region: "TX",
+  regionName: "Texas",
+  areaLabel: "Abilene, TX and the Big Country",
+  tagline: "Machinery rigging and heavy equipment moving for Abilene and the Big Country",
+} as const;
+
+export const nav = [
+  { href: "/services/machinery-rigging", label: "Machinery Rigging" },
+  { href: "/services/data-center-rigging", label: "Data Center Rigging" },
+  { href: "/services/crane-and-heavy-lift", label: "Crane & Heavy Lift" },
+  { href: "/services/heavy-equipment-hauling", label: "Heavy Hauling" },
+  { href: "/services/millwright-services", label: "Millwright" },
+  { href: "/service-areas", label: "Service Areas" },
+  { href: "/guides/machinery-rigging-cost-abilene-tx", label: "Cost Guide" },
+] as const;
+
+export const services = [
+  {
+    href: "/services/machinery-rigging",
+    slug: "machinery-rigging",
+    name: "Machinery Rigging",
+    short:
+      "Industrial machinery moving, plant relocations, CNC, press, and compressor placement, jack-and-slide, and hydraulic gantry work.",
+  },
+  {
+    href: "/services/data-center-rigging",
+    slug: "data-center-rigging",
+    name: "Data Center Rigging",
+    short:
+      "Placement of chillers, transformers, switchgear, UPS systems, and backup generators for data center and power projects.",
+  },
+  {
+    href: "/services/crane-and-heavy-lift",
+    slug: "crane-and-heavy-lift",
+    name: "Crane and Heavy Lift",
+    short:
+      "Lift planning, spreader bars, tandem lifts, and coordinated crane and rigging packages.",
+  },
+  {
+    href: "/services/heavy-equipment-hauling",
+    slug: "heavy-equipment-hauling",
+    name: "Heavy Equipment Hauling",
+    short:
+      "RGN and lowboy transport with oversize load coordination on I-20, US-83, US-84, and US-277.",
+  },
+  {
+    href: "/services/millwright-services",
+    slug: "millwright-services",
+    name: "Millwright Services",
+    short:
+      "Precision alignment, leveling, anchoring, grouting, and turnkey equipment installation.",
+  },
+] as const;
+
+export const serviceAreas = [
+  {
+    name: "Abilene",
+    detail:
+      "Primary coverage for plants, commercial sites, data center campuses, and contractor yards inside Abilene city limits and the immediate industrial corridors.",
+  },
+  {
+    name: "Taylor County",
+    detail:
+      "Countywide coverage for rural industrial sites, substations, wind-adjacent yards, and fabrication shops outside the city.",
+  },
+  {
+    name: "Dyess AFB corridor",
+    detail:
+      "Contractor and vendor support along the Dyess Air Force Base corridor for equipment that must move on a controlled schedule and through secured access.",
+  },
+  {
+    name: "Sweetwater",
+    detail:
+      "Nolan County coverage for energy, manufacturing, and commercial mechanical work west of Abilene on I-20.",
+  },
+  {
+    name: "Clyde",
+    detail:
+      "Callahan County coverage east of Abilene for shops, plants, and commercial sites along the I-20 corridor.",
+  },
+  {
+    name: "Merkel",
+    detail:
+      "West Taylor County coverage for industrial and commercial equipment moves between Abilene and Trent.",
+  },
+  {
+    name: "Anson",
+    detail:
+      "Jones County coverage north of Abilene for agricultural processing, energy, and municipal equipment work.",
+  },
+  {
+    name: "Cisco",
+    detail:
+      "Eastland County coverage for plants, commercial HVAC, and equipment arriving or leaving on I-20.",
+  },
+  {
+    name: "Breckenridge",
+    detail:
+      "Stephens County coverage for oilfield, energy, and industrial equipment moving north of the I-20 corridor.",
+  },
+  {
+    name: "Eastland",
+    detail:
+      "Eastland County seat coverage for manufacturing, commercial, and energy-related machinery moves.",
+  },
+] as const;
+
+export const quoteServices = [
+  "Machinery rigging",
+  "Data center rigging",
+  "Crane and heavy lift",
+  "Heavy equipment hauling",
+  "Millwright services",
+  "Plant relocation",
+  "Other / not sure",
+] as const;
+
+export function absoluteUrl(path = "/"): string {
+  if (path === "/") return site.domain;
+  return `${site.domain}${path.startsWith("/") ? path : `/${path}`}`;
+}
