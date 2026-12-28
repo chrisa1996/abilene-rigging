@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { FormEvent, useState } from "react";
 import { quoteServices, site } from "@/lib/site";
 
@@ -172,7 +173,11 @@ export function QuoteForm({ sourcePath, defaultService, compact = false }: Props
         {status === "submitting" ? "Sending request…" : "Get a rigging quote"}
       </button>
       <p className="mt-3 text-xs leading-5 text-paper/60">
-        Details are used to prepare a quote and contact you about this project. No account is created.
+        Details are used to prepare a quote and contact you about this project. No account is created. See the{" "}
+        <Link href="/privacy" className="text-amber underline">
+          privacy policy
+        </Link>
+        .
       </p>
     </form>
   );

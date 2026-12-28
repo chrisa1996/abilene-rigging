@@ -9,9 +9,9 @@ import { pageMetadata } from "@/lib/seo";
 import { serviceAreas, services, site } from "@/lib/site";
 
 export const metadata = pageMetadata({
-  title: "Abilene Rigging | Machinery Rigging & Heavy Equipment Moving in Abilene, TX",
+  title: "Machinery Rigging & Heavy Equipment Moving | Abilene, TX",
   description:
-    "Request a written quote for machinery rigging, data center equipment placement, crane lifts, heavy hauling, and millwright work in Abilene, TX and the Big Country.",
+    "Request a written quote for machinery rigging, crane lifts, heavy hauling, and millwright work in Abilene, TX and the Big Country.",
   path: "/",
   absoluteTitle: true,
 });

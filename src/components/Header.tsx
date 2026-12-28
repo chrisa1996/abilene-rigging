@@ -3,6 +3,7 @@ import { MobileMenu } from "@/components/MobileMenu";
 import { site } from "@/lib/site";
 
 const shortNav = [
+  { href: "/services", label: "Services" },
   { href: "/services/machinery-rigging", label: "Machinery" },
   { href: "/services/data-center-rigging", label: "Data Center" },
   { href: "/services/crane-and-heavy-lift", label: "Crane & Lift" },

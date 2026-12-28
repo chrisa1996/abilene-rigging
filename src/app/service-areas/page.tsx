@@ -9,9 +9,9 @@ import { pageMetadata } from "@/lib/seo";
 import { serviceAreas } from "@/lib/site";
 
 export const metadata = pageMetadata({
-  title: "Service Areas: Abilene, Taylor County, and the Big Country",
+  title: "Service Areas: Abilene and the Big Country",
   description:
-    "Machinery rigging and heavy equipment moving coverage for Abilene, Taylor County, Dyess AFB corridor, Sweetwater, Clyde, Merkel, Anson, Cisco, Breckenridge, and Eastland.",
+    "Machinery rigging and heavy equipment moving for Abilene, Taylor County, Snyder, Brownwood, Coleman, San Angelo, and nearby West Texas towns.",
   path: "/service-areas",
 });
 
@@ -36,9 +36,9 @@ export default function ServiceAreasPage() {
             />
             <h1 className="mt-6 font-display text-5xl text-white">Service areas across Abilene and the Big Country</h1>
             <p className="mt-4 max-w-2xl text-lg leading-8 text-paper/80">
-              Abilene is the hub. Quotes cover Taylor County and the nearby towns that share the same
-              industrial, energy, and commercial mechanical work. Send the jobsite city or ZIP with the
-              equipment facts.
+              Abilene is the hub. Quotes cover Taylor County, nearby Big Country towns, and West Texas
+              jobsites in Snyder, Brownwood, Coleman, and San Angelo when the route, permits, and crew
+              travel fit the schedule. Send the jobsite city or ZIP with the equipment facts.
             </p>
           </div>
           <QuoteForm sourcePath="/service-areas" compact />

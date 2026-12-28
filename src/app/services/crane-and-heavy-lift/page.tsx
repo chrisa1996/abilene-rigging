@@ -3,7 +3,7 @@ import { craneFaqs } from "@/lib/content";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata({
-  title: "Crane and Heavy Lift Rigging in Abilene, TX",
+  title: "Crane and Heavy Lift in Abilene, TX",
   description:
     "Lift planning, spreader bars, tandem lifts, and crane and rigging packages for heavy equipment placement in Abilene, TX and the Big Country.",
   path: "/services/crane-and-heavy-lift",

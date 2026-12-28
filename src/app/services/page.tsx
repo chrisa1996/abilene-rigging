@@ -7,7 +7,7 @@ import { pageMetadata } from "@/lib/seo";
 import { services } from "@/lib/site";
 
 export const metadata = pageMetadata({
-  title: "Rigging, Crane, Hauling, and Millwright Services",
+  title: "Rigging, Crane, Hauling, and Millwright",
   description:
     "Compare machinery rigging, data center equipment placement, crane and heavy lift, heavy equipment hauling, and millwright services for Abilene, TX.",
   path: "/services",
