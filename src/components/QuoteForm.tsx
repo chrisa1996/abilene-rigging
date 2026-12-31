@@ -173,7 +173,8 @@ export function QuoteForm({ sourcePath, defaultService, compact = false }: Props
         {status === "submitting" ? "Sending request…" : "Get a rigging quote"}
       </button>
       <p className="mt-3 text-xs leading-5 text-paper/60">
-        Details are used to prepare a quote and contact you about this project. No account is created. See the{" "}
+        By submitting, you agree we may share your request with a local partner who will contact you about
+        your quote. No account is created. See the{" "}
         <Link href="/privacy" className="text-amber underline">
           privacy policy
         </Link>

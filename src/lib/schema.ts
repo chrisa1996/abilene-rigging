@@ -36,10 +36,12 @@ export function serviceSchema({
   name,
   description,
   path,
+  areaServed,
 }: {
   name: string;
   description: string;
   path: string;
+  areaServed?: { "@type": string; name: string };
 }) {
   return {
     "@context": "https://schema.org",
@@ -48,7 +50,7 @@ export function serviceSchema({
     description,
     url: absoluteUrl(path),
     provider: { "@id": `${site.domain}/#business` },
-    areaServed: {
+    areaServed: areaServed ?? {
       "@type": "AdministrativeArea",
       name: "Abilene, Texas and the Big Country",
     },

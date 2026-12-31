@@ -151,7 +151,52 @@ export const serviceAreas = [
     detail:
       "Tom Green County coverage southwest of Abilene on US-277 for manufacturing, energy, and commercial equipment placement and heavy hauling.",
   },
+  {
+    name: "Big Spring",
+    schemaType: "City",
+    detail:
+      "Howard County coverage west of Abilene on I-20 for energy, industrial, and commercial equipment moves between Sweetwater and Midland.",
+  },
+  {
+    name: "Midland",
+    schemaType: "City",
+    detail:
+      "Midland County coverage in the Permian Basin for oilfield, energy, and industrial machinery quotes when the route, permits, and crew travel fit the schedule.",
+  },
+  {
+    name: "Haskell",
+    schemaType: "City",
+    detail:
+      "Haskell County coverage north of Abilene for agricultural processing, energy, and municipal equipment work on the US-277 corridor.",
+  },
+  {
+    name: "Odessa",
+    schemaType: "City",
+    detail:
+      "Ector County coverage west of Midland for Permian oilfield and industrial equipment quotes when the I-20 route, permits, and crew travel fit the schedule.",
+  },
 ] as const;
+
+export const locationPages = [
+  { href: "/locations/sweetwater-tx", label: "Sweetwater" },
+  { href: "/locations/midland-tx", label: "Midland" },
+  { href: "/locations/haskell-tx", label: "Haskell" },
+  { href: "/locations/big-spring-tx", label: "Big Spring" },
+  { href: "/locations/san-angelo-tx", label: "San Angelo" },
+  { href: "/locations/snyder-tx", label: "Snyder" },
+  { href: "/locations/brownwood-tx", label: "Brownwood" },
+  { href: "/locations/odessa-tx", label: "Odessa" },
+] as const;
+
+export const projectPages = [
+  { href: "/projects/data-center-construction", label: "Data center construction" },
+  { href: "/projects/wind-farm-rigging", label: "Wind farm rigging" },
+  { href: "/projects/oilfield-energy-rigging", label: "Oilfield and energy rigging" },
+] as const;
+
+export function locationHrefForArea(name: string): string | undefined {
+  return locationPages.find((page) => page.label === name)?.href;
+}
 
 export const quoteServices = [
   "Machinery rigging",

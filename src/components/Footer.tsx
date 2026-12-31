@@ -23,6 +23,16 @@ export function Footer() {
               </li>
             ))}
             <li>
+              <Link href="/locations" className="hover:text-amber">
+                Locations
+              </Link>
+            </li>
+            <li>
+              <Link href="/projects" className="hover:text-amber">
+                Projects
+              </Link>
+            </li>
+            <li>
               <Link href="/quote" className="hover:text-amber">
                 Request a quote
               </Link>

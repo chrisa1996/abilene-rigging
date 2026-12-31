@@ -3,7 +3,9 @@ import { CtaBand } from "@/components/CtaBand";
 import { FaqList } from "@/components/FaqList";
 import { JsonLd } from "@/components/JsonLd";
 import { QuoteForm } from "@/components/QuoteForm";
+import Link from "next/link";
 import { breadcrumbSchema, faqSchema, serviceSchema } from "@/lib/schema";
+import { locationPages, projectPages } from "@/lib/site";
 
 export function ServiceArticle({
   path,
@@ -60,6 +62,22 @@ export function ServiceArticle({
       </section>
       <article className="mx-auto max-w-6xl px-4 py-12">
         <div className="prose-rigging max-w-3xl space-y-5 text-base leading-7 text-ink/85">{children}</div>
+        <section className="mt-12">
+          <h2 className="font-display text-3xl text-ink">Town and project pages</h2>
+          <p className="mt-3 max-w-3xl leading-7 text-ink/75">
+            Use a town page when the search is about a nearby West Texas city, or a project page when the
+            work is data center construction, wind, or oilfield and energy equipment.
+          </p>
+          <ul className="mt-4 grid gap-2 sm:grid-cols-2">
+            {[...locationPages, ...projectPages].map((item) => (
+              <li key={item.href}>
+                <Link href={item.href} className="underline">
+                  {item.label}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </section>
         <section className="mt-12">
           <h2 className="font-display text-3xl text-ink">Questions about {name.toLowerCase()}</h2>
           <div className="mt-4">
