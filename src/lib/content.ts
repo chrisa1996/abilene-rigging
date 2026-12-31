@@ -27,7 +27,7 @@ export const homeFaqs = [
   {
     question: "Which cities do you cover besides Abilene?",
     answer:
-      "Coverage includes Abilene, Taylor County, the Dyess AFB corridor, Sweetwater, Clyde, Merkel, Anson, Cisco, Breckenridge, and Eastland. Other Big Country jobsites are quoted when the route, permits, and crew travel fit the schedule.",
+      "Coverage includes Abilene, Taylor County, the Dyess AFB corridor, Sweetwater, Clyde, Merkel, Anson, Cisco, Breckenridge, Eastland, Snyder, Brownwood, Coleman, and San Angelo. Other West Texas jobsites are quoted when the route, permits, and crew travel fit the schedule.",
   },
   {
     question: "Do oversize loads on I-20 need a Texas permit?",
@@ -181,7 +181,7 @@ export const areaFaqs = [
   {
     question: "Is Abilene the only city you serve?",
     answer:
-      "Abilene is the hub. Quotes also cover Taylor County, the Dyess AFB corridor, Sweetwater, Clyde, Merkel, Anson, Cisco, Breckenridge, and Eastland.",
+      "Abilene is the hub. Quotes also cover Taylor County, the Dyess AFB corridor, Sweetwater, Clyde, Merkel, Anson, Cisco, Breckenridge, Eastland, Snyder, Brownwood, Coleman, and San Angelo.",
   },
   {
     question: "Can you mobilize to a rural Taylor County site?",

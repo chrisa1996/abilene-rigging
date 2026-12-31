@@ -20,36 +20,51 @@ const source = Source_Sans_3({
   variable: "--font-source",
 });
 
+const ogImage = {
+  url: "https://abilenerigging.com/og.jpg",
+  width: 1200,
+  height: 630,
+  type: "image/jpeg",
+  alt: "Abilene Rigging machinery rigging and heavy equipment moving",
+} as const;
+
 export const metadata: Metadata = {
   metadataBase: new URL(site.domain),
   title: {
-    default: "Abilene Rigging | Machinery Rigging & Heavy Equipment Moving in Abilene, TX",
+    default: "Machinery Rigging & Heavy Equipment Moving | Abilene, TX",
     template: "%s | Abilene Rigging",
   },
   description:
     "Quote machinery rigging, data center equipment placement, crane lifts, heavy hauling, and millwright installation in Abilene, TX and the Big Country.",
   alternates: { canonical: site.domain },
   openGraph: {
+    title: "Machinery Rigging & Heavy Equipment Moving | Abilene, TX",
+    description:
+      "Quote machinery rigging, data center equipment placement, crane lifts, heavy hauling, and millwright installation in Abilene, TX and the Big Country.",
+    url: site.domain,
     siteName: site.name,
     locale: "en_US",
     type: "website",
+    images: [ogImage],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Machinery Rigging & Heavy Equipment Moving | Abilene, TX",
+    description:
+      "Quote machinery rigging, data center equipment placement, crane lifts, heavy hauling, and millwright installation in Abilene, TX and the Big Country.",
+    images: [ogImage.url],
   },
   icons: {
-    icon: "/icon.svg",
+    icon: [
+      { url: "/favicon.ico", sizes: "32x32", type: "image/x-icon" },
+      { url: "/icon.svg", type: "image/svg+xml" },
+    ],
   },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en" data-scroll-behavior="smooth" className={`${barlow.variable} ${source.variable} h-full antialiased`}>
-      <head>
-        <meta property="og:title" content="Abilene Rigging" />
-        <meta property="og:image" content="/og.jpg" />
-        <meta property="og:image:type" content="image/jpeg" />
-        <meta property="og:image:width" content="1200" />
-        <meta property="og:image:height" content="630" />
-        <meta name="twitter:card" content="summary_large_image" />
-      </head>
       <body className="flex min-h-full flex-col bg-ink pb-20 text-ink md:pb-0">
         <JsonLd data={localBusinessSchema()} />
         <Header />

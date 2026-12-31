@@ -17,7 +17,7 @@ Quote form: ${site.domain}/quote
 - Millwright alignment, leveling, anchoring, grouting, and equipment installation
 
 ## Coverage
-Abilene, Taylor County, Dyess AFB corridor, Sweetwater, Clyde, Merkel, Anson, Cisco, Breckenridge, Eastland.
+Abilene, Taylor County, Dyess AFB corridor, Sweetwater, Clyde, Merkel, Anson, Cisco, Breckenridge, Eastland, Snyder, Brownwood, Coleman, San Angelo.
 
 ## Safety framing
 Lift and rigging plans are written around applicable OSHA requirements, including 29 CFR 1926 Subpart CC, and ASME B30 practices for slings, below-the-hook devices, and rigging hardware. This site does not publish testimonials, reviews, or client logos.
@@ -32,9 +32,11 @@ There is no flat citywide price list. Cost depends on weight, dimensions, access
 - Crane and heavy lift: ${site.domain}/services/crane-and-heavy-lift
 - Heavy equipment hauling: ${site.domain}/services/heavy-equipment-hauling
 - Millwright services: ${site.domain}/services/millwright-services
+- Services: ${site.domain}/services
 - Service areas: ${site.domain}/service-areas
 - Cost guide: ${site.domain}/guides/machinery-rigging-cost-abilene-tx
 - Quote: ${site.domain}/quote
+- Privacy: ${site.domain}/privacy
 `;
 
   return new Response(body, {

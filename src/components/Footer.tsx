@@ -27,6 +27,11 @@ export function Footer() {
                 Request a quote
               </Link>
             </li>
+            <li>
+              <Link href="/privacy" className="hover:text-amber">
+                Privacy
+              </Link>
+            </li>
           </ul>
         </div>
         <div>

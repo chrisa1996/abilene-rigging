@@ -9,8 +9,9 @@ export function localBusinessSchema() {
     url: site.domain,
     telephone: site.phoneE164,
     description: site.tagline,
+    image: "https://abilenerigging.com/og.jpg",
     areaServed: serviceAreas.map((area) => ({
-      "@type": "City",
+      "@type": area.schemaType,
       name: `${area.name}, TX`,
     })),
     address: {

@@ -18,6 +18,7 @@ export const site = {
 } as const;
 
 export const nav = [
+  { href: "/services", label: "Services" },
   { href: "/services/machinery-rigging", label: "Machinery Rigging" },
   { href: "/services/data-center-rigging", label: "Data Center Rigging" },
   { href: "/services/crane-and-heavy-lift", label: "Crane & Heavy Lift" },
@@ -68,53 +69,87 @@ export const services = [
 export const serviceAreas = [
   {
     name: "Abilene",
+    schemaType: "City",
     detail:
       "Primary coverage for plants, commercial sites, data center campuses, and contractor yards inside Abilene city limits and the immediate industrial corridors.",
   },
   {
     name: "Taylor County",
+    schemaType: "AdministrativeArea",
     detail:
       "Countywide coverage for rural industrial sites, substations, wind-adjacent yards, and fabrication shops outside the city.",
   },
   {
     name: "Dyess AFB corridor",
+    schemaType: "AdministrativeArea",
     detail:
       "Contractor and vendor support along the Dyess Air Force Base corridor for equipment that must move on a controlled schedule and through secured access.",
   },
   {
     name: "Sweetwater",
+    schemaType: "City",
     detail:
       "Nolan County coverage for energy, manufacturing, and commercial mechanical work west of Abilene on I-20.",
   },
   {
     name: "Clyde",
+    schemaType: "City",
     detail:
       "Callahan County coverage east of Abilene for shops, plants, and commercial sites along the I-20 corridor.",
   },
   {
     name: "Merkel",
+    schemaType: "City",
     detail:
       "West Taylor County coverage for industrial and commercial equipment moves between Abilene and Trent.",
   },
   {
     name: "Anson",
+    schemaType: "City",
     detail:
       "Jones County coverage north of Abilene for agricultural processing, energy, and municipal equipment work.",
   },
   {
     name: "Cisco",
+    schemaType: "City",
     detail:
       "Eastland County coverage for plants, commercial HVAC, and equipment arriving or leaving on I-20.",
   },
   {
     name: "Breckenridge",
+    schemaType: "City",
     detail:
       "Stephens County coverage for oilfield, energy, and industrial equipment moving north of the I-20 corridor.",
   },
   {
     name: "Eastland",
+    schemaType: "City",
     detail:
       "Eastland County seat coverage for manufacturing, commercial, and energy-related machinery moves.",
+  },
+  {
+    name: "Snyder",
+    schemaType: "City",
+    detail:
+      "Scurry County coverage northwest of Abilene for oilfield, energy, and industrial equipment moving on US-84 and nearby West Texas routes.",
+  },
+  {
+    name: "Brownwood",
+    schemaType: "City",
+    detail:
+      "Brown County coverage southeast of Abilene for manufacturing, commercial mechanical, and plant equipment that needs a written rigging or hauling scope.",
+  },
+  {
+    name: "Coleman",
+    schemaType: "City",
+    detail:
+      "Coleman County coverage south of Abilene for energy, agricultural processing, and industrial machinery moves that mobilize from the Abilene hub.",
+  },
+  {
+    name: "San Angelo",
+    schemaType: "City",
+    detail:
+      "Tom Green County coverage southwest of Abilene on US-277 for manufacturing, energy, and commercial equipment placement and heavy hauling.",
   },
 ] as const;
 

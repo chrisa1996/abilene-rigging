@@ -6,9 +6,9 @@ import { pageMetadata } from "@/lib/seo";
 import { site } from "@/lib/site";
 
 export const metadata = pageMetadata({
-  title: "Request a Machinery Rigging Quote in Abilene, TX",
+  title: "Request a Rigging Quote in Abilene, TX",
   description:
-    "Submit equipment weight, jobsite city or ZIP, and timeline for a written machinery rigging, heavy lift, hauling, or millwright quote in Abilene and the Big Country.",
+    "Send equipment weight, jobsite, and timeline for a written rigging, heavy lift, hauling, or millwright quote in Abilene and the Big Country.",
   path: "/quote",
 });
 

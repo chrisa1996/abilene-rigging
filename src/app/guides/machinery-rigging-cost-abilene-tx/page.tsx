@@ -9,7 +9,7 @@ import { breadcrumbSchema, faqSchema } from "@/lib/schema";
 import { pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata({
-  title: "Machinery Rigging Cost Guide for Abilene, TX",
+  title: "Machinery Rigging Costs in Abilene, TX",
   description:
     "B2B planning guide to machinery rigging and heavy-lift cost factors in Abilene, TX: weight, access, crane time, site prep, and Texas oversize permitting notes.",
   path: "/guides/machinery-rigging-cost-abilene-tx",
