@@ -5,6 +5,7 @@ import { JsonLd } from "@/components/JsonLd";
 import { townPages } from "@/lib/landings";
 import { breadcrumbSchema } from "@/lib/schema";
 import { pageMetadata } from "@/lib/seo";
+import { site } from "@/lib/site";
 
 export const metadata = pageMetadata({
   title: "West Texas Crane and Rigging Locations",
@@ -36,6 +37,20 @@ export default function LocationsPage() {
             for nearby West Texas jobsites. Each page asks for the same equipment facts and uses the same
             quote form.
           </p>
+          <div className="mt-6 flex flex-col gap-3 sm:flex-row">
+            <a
+              href={site.phoneTel}
+              className="inline-flex h-12 items-center justify-center bg-amber px-5 font-display tracking-wide text-ink uppercase"
+            >
+              Call {site.phoneDisplay}
+            </a>
+            <Link
+              href="/quote"
+              className="inline-flex h-12 items-center justify-center border border-white/20 px-5 font-display tracking-wide text-white uppercase"
+            >
+              Open the quote form
+            </Link>
+          </div>
         </div>
       </section>
       <section className="mx-auto grid max-w-6xl gap-4 px-4 py-12 md:grid-cols-2">
