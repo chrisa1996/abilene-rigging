@@ -43,3 +43,13 @@ Leads are stored in local PGlite (`.pglite/`) when `DATABASE_URL` is unset. Publ
 - Project Notes
 
 The confirmation screen returns a reference ID such as `AR-1A2B3C4D`.
+
+## IndexNow
+
+The site hosts an IndexNow key file at `https://abilenerigging.com/db7b9008a62f4fa7f195258abb84b424.txt`. After a production deploy, resubmit every sitemap URL with:
+
+```bash
+npm run indexnow
+```
+
+That script reads `https://abilenerigging.com/sitemap.xml` and POSTs the URL list to `https://api.indexnow.org/indexnow`. No account is required. Override `INDEXNOW_SITEMAP`, `INDEXNOW_HOST`, or `INDEXNOW_ENDPOINT` if you need to resubmit a different host.

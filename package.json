@@ -6,7 +6,8 @@
     "dev": "next dev",
     "build": "next build && node scripts/migrate.mjs",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "indexnow": "node scripts/indexnow-submit.mjs"
   },
   "dependencies": {
     "@electric-sql/pglite": "^0.3.14",
