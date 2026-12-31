@@ -17,7 +17,7 @@ Quote form: ${site.domain}/quote
 - Millwright alignment, leveling, anchoring, grouting, and equipment installation
 
 ## Coverage
-Abilene, Taylor County, Dyess AFB corridor, Sweetwater, Clyde, Merkel, Anson, Cisco, Breckenridge, Eastland, Snyder, Brownwood, Coleman, San Angelo.
+Abilene, Taylor County, Dyess AFB corridor, Sweetwater, Clyde, Merkel, Anson, Cisco, Breckenridge, Eastland, Snyder, Brownwood, Coleman, San Angelo, Big Spring, Midland, Haskell, Odessa.
 
 ## Safety framing
 Lift and rigging plans are written around applicable OSHA requirements, including 29 CFR 1926 Subpart CC, and ASME B30 practices for slings, below-the-hook devices, and rigging hardware. This site does not publish testimonials, reviews, or client logos.
@@ -34,6 +34,19 @@ There is no flat citywide price list. Cost depends on weight, dimensions, access
 - Millwright services: ${site.domain}/services/millwright-services
 - Services: ${site.domain}/services
 - Service areas: ${site.domain}/service-areas
+- Locations: ${site.domain}/locations
+- Sweetwater: ${site.domain}/locations/sweetwater-tx
+- Midland: ${site.domain}/locations/midland-tx
+- Haskell: ${site.domain}/locations/haskell-tx
+- Big Spring: ${site.domain}/locations/big-spring-tx
+- San Angelo: ${site.domain}/locations/san-angelo-tx
+- Snyder: ${site.domain}/locations/snyder-tx
+- Brownwood: ${site.domain}/locations/brownwood-tx
+- Odessa: ${site.domain}/locations/odessa-tx
+- Projects: ${site.domain}/projects
+- Data center construction: ${site.domain}/projects/data-center-construction
+- Wind farm rigging: ${site.domain}/projects/wind-farm-rigging
+- Oilfield and energy rigging: ${site.domain}/projects/oilfield-energy-rigging
 - Cost guide: ${site.domain}/guides/machinery-rigging-cost-abilene-tx
 - Quote: ${site.domain}/quote
 - Privacy: ${site.domain}/privacy

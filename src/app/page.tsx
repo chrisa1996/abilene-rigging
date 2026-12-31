@@ -6,7 +6,7 @@ import { QuoteForm } from "@/components/QuoteForm";
 import { homeFaqs, industries, processSteps } from "@/lib/content";
 import { faqSchema } from "@/lib/schema";
 import { pageMetadata } from "@/lib/seo";
-import { serviceAreas, services, site } from "@/lib/site";
+import { locationHrefForArea, projectPages, serviceAreas, services, site } from "@/lib/site";
 
 export const metadata = pageMetadata({
   title: "Machinery Rigging & Heavy Equipment Moving | Abilene, TX",
@@ -99,6 +99,22 @@ export default function HomePage() {
               </article>
             ))}
           </div>
+          <p className="mt-6 text-sm text-ink/70">
+            Project-type pages cover{" "}
+            {projectPages.map((page, index) => (
+              <span key={page.href}>
+                {index > 0 ? (index === projectPages.length - 1 ? ", and " : ", ") : null}
+                <Link href={page.href} className="underline">
+                  {page.label}
+                </Link>
+              </span>
+            ))}
+            . See all{" "}
+            <Link href="/projects" className="underline">
+              project pages
+            </Link>
+            .
+          </p>
         </div>
       </section>
 
@@ -112,14 +128,27 @@ export default function HomePage() {
             <Link href="/service-areas" className="underline">
               service areas page
             </Link>{" "}
-            for city-level notes.
+            for city-level notes, or open a{" "}
+            <Link href="/locations" className="underline">
+              town landing page
+            </Link>{" "}
+            for Sweetwater, Midland, Haskell, and other nearby cities.
           </p>
           <ul className="mt-6 grid gap-3 sm:grid-cols-2 md:grid-cols-5">
-            {serviceAreas.map((area) => (
-              <li key={area.name} className="border border-ink/10 bg-white px-3 py-3 font-display text-lg">
-                {area.name}
-              </li>
-            ))}
+            {serviceAreas.map((area) => {
+              const href = locationHrefForArea(area.name);
+              return (
+                <li key={area.name} className="border border-ink/10 bg-white px-3 py-3 font-display text-lg">
+                  {href ? (
+                    <Link href={href} className="hover:text-amber">
+                      {area.name}
+                    </Link>
+                  ) : (
+                    area.name
+                  )}
+                </li>
+              );
+            })}
           </ul>
         </div>
       </section>

@@ -4,7 +4,7 @@ import { CtaBand } from "@/components/CtaBand";
 import { JsonLd } from "@/components/JsonLd";
 import { breadcrumbSchema } from "@/lib/schema";
 import { pageMetadata } from "@/lib/seo";
-import { services } from "@/lib/site";
+import { projectPages, services } from "@/lib/site";
 
 export const metadata = pageMetadata({
   title: "Rigging, Crane, Hauling, and Millwright",
@@ -44,6 +44,24 @@ export default function ServicesPage() {
             <p className="mt-3 leading-7 text-ink/75">{service.short}</p>
           </Link>
         ))}
+      </section>
+      <section className="bg-paper-2 px-4 py-12">
+        <div className="mx-auto max-w-6xl">
+          <h2 className="font-display text-3xl text-ink">Project-type pages</h2>
+          <p className="mt-3 max-w-3xl leading-7 text-ink/75">
+            Use these pages when the work is a data center build, a wind site, or oilfield and energy
+            equipment rather than a single service line.
+          </p>
+          <ul className="mt-6 grid gap-3 md:grid-cols-3">
+            {projectPages.map((page) => (
+              <li key={page.href}>
+                <Link href={page.href} className="block border border-ink/10 bg-white p-4 hover:border-amber">
+                  {page.label}
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
       </section>
       <CtaBand />
     </>
