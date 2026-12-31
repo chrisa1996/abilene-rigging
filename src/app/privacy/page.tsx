@@ -8,7 +8,7 @@ import { site } from "@/lib/site";
 export const metadata = pageMetadata({
   title: "Privacy Policy",
   description:
-    "How quote-form details such as name, company, phone, email, and project scope are used to coordinate machinery rigging quotes in Abilene and West Texas.",
+    "How quote-form details and call information are used and shared with local partners who may contact you about a rigging quote in Abilene and West Texas.",
   path: "/privacy",
 });
 
@@ -31,9 +31,9 @@ export default function PrivacyPage() {
           />
           <h1 className="mt-6 font-display text-5xl text-white">Privacy policy</h1>
           <p className="mt-4 text-lg leading-8 text-paper/80">
-            This page explains how {site.name} uses the details you send through the quote form. The site
-            collects those details so a coordinator can prepare a machinery rigging or heavy-equipment quote
-            for jobsites in Abilene and West Texas.
+            This page explains how {site.name} uses quote-form details and call information. Those details
+            help coordinate a machinery rigging or heavy-equipment quote for jobsites in Abilene and West
+            Texas, and they may be shared with independent local partners who contact you about the work.
           </p>
         </div>
       </section>
@@ -50,9 +50,10 @@ export default function PrivacyPage() {
           <h2 className="font-display text-3xl text-ink">How those details are used</h2>
           <p className="mt-3">
             {site.name} uses quote-form details to review the machine, the jobsite, and the timeline, then to
-            coordinate a written machinery rigging, crane, hauling, or millwright quote. A coordinator may call
-            or email you about that request. The same details are stored with a reference ID so the request can
-            be found later.
+            coordinate a machinery rigging, crane, hauling, or millwright quote. A coordinator or a local
+            partner may call or email you about that request. Quote requests are stored with a reference ID so
+            they can be found later. If you call the number on this site, the call information needed to follow
+            up, such as your phone number and what you asked about, may be used the same way.
           </p>
           <p className="mt-3">
             Quote requests are used for Abilene, Taylor County, the Big Country, and other West Texas jobsites
@@ -63,17 +64,23 @@ export default function PrivacyPage() {
         <section>
           <h2 className="font-display text-3xl text-ink">What this site does not do</h2>
           <p className="mt-3">
-            Submitting the form does not create an account. This site does not sell quote-form details, publish
-            them as reviews, or use them to build a public customer list. The form includes a hidden field used
-            only to reduce automated spam.
+            Submitting the form does not create an account. This site does not publish quote requests as
+            reviews or use them to build a public customer list. The form includes a hidden field used only to
+            reduce automated spam.
           </p>
         </section>
         <section>
           <h2 className="font-display text-3xl text-ink">Who receives a quote request</h2>
           <p className="mt-3">
             Quote requests are stored for {site.name} so the request can be reviewed. If outbound notification
-            is configured, the same request may be sent to the quote desk so a coordinator can follow up. Those
-            details are used to prepare and discuss the quote.
+            is configured, the same request may be sent to the quote desk so a coordinator can follow up.
+          </p>
+          <p className="mt-3">
+            Quote request details and call information are shared with independent local crane, rigging, and
+            machinery partners so they can contact you and provide a quote. Those partners may fulfill the
+            job. This site may be paid when a request or call is shared with a partner. Partners receive the
+            details they need to reach you and understand the work, such as your name, company, phone, email,
+            and project scope.
           </p>
         </section>
         <section>
@@ -91,7 +98,7 @@ export default function PrivacyPage() {
             follow-up.
           </p>
         </section>
-        <p className="text-sm text-ink/60">Last updated December 28, 2026.</p>
+        <p className="text-sm text-ink/60">Last updated December 31, 2026.</p>
       </article>
     </>
   );
